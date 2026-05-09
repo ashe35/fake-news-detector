@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Machine Learning Models (large files)
+*.pkl
+*.h5
+*.joblib
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+package-lock.json
+
+# React
+/frontend/build
+/frontend-pro/build
+/frontend/.env.local
+/frontend/.env.development.local
+/frontend/.env.test.local
+/frontend/.env.production.local
+/frontend-pro/.env.local
+/frontend-pro/.env.development.local
+/frontend-pro/.env.test.local
+/frontend-pro/.env.production.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dataset (large CSV files)
+/dataset/*.csv
+/dataset/*.zip
+
+# Environment variables (contains secrets)
+.env
+.env.local
+.env.production
+
+# Test files
+test_*.py
+check_*.py
+test_*.html
+
+# Logs
+*.log
+logs/
+
